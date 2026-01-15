@@ -42,7 +42,7 @@ sys
 
 ▶️ Cách chạy chương trình
 1. Clone hoặc tải source code
-git clone https://github.com/your-username/mr-hop-thanos.git
+git clone https://github.com/Haidang27/mr-hop-thanos.git
 cd mr-hop-thanos
 
 2. Chạy chương trình
